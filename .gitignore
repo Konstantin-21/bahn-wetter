@@ -1,0 +1,11 @@
+data/raw/
+data/processed/
+mlflow.db
+mlruns/
+mlartifacts/
+models/*
+!models/app_modell.joblib
+!models/info.json
+.venv/
+__pycache__/
+.ipynb_checkpoints/

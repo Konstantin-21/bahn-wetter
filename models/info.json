@@ -1,0 +1,127 @@
+{
+  "modell": "Random Forest",
+  "schwelle": 0.5319456918379711,
+  "zeitraum_test": [
+    "2026-08-19 18:00:00",
+    "2026-10-31 22:00:00"
+  ],
+  "metriken": {
+    "ROC-AUC": 0.7856,
+    "PR-AUC": 0.6614,
+    "Precision": 0.5888,
+    "Recall": 0.6539,
+    "F1": 0.6196,
+    "Inferenz (ms)": 32.0967,
+    "Größe (MB)": 22.1547
+  },
+  "vergleich": [
+    {
+      "Modell": "Random Forest ohne Wetter",
+      "ROC-AUC": 0.7928,
+      "PR-AUC": 0.6769,
+      "Precision": 0.5826,
+      "Recall": 0.6966,
+      "F1": 0.6345,
+      "Inferenz (ms)": 31.2157,
+      "Größe (MB)": 26.2226
+    },
+    {
+      "Modell": "Random Forest",
+      "ROC-AUC": 0.7856,
+      "PR-AUC": 0.6614,
+      "Precision": 0.5888,
+      "Recall": 0.6539,
+      "F1": 0.6196,
+      "Inferenz (ms)": 32.0967,
+      "Größe (MB)": 22.1547
+    },
+    {
+      "Modell": "Entscheidungsbaum",
+      "ROC-AUC": 0.7674,
+      "PR-AUC": 0.6384,
+      "Precision": 0.5474,
+      "Recall": 0.6766,
+      "F1": 0.6052,
+      "Inferenz (ms)": 3.0662,
+      "Größe (MB)": 0.0392
+    },
+    {
+      "Modell": "kNN",
+      "ROC-AUC": 0.74,
+      "PR-AUC": 0.6046,
+      "Precision": 0.6793,
+      "Recall": 0.3363,
+      "F1": 0.4499,
+      "Inferenz (ms)": 5.4076,
+      "Größe (MB)": 2.0433
+    },
+    {
+      "Modell": "Lineare SVM",
+      "ROC-AUC": 0.7183,
+      "PR-AUC": 0.5813,
+      "Precision": 0.5042,
+      "Recall": 0.6293,
+      "F1": 0.5599,
+      "Inferenz (ms)": 4.6426,
+      "Größe (MB)": 0.0022
+    },
+    {
+      "Modell": "Logistische Regression",
+      "ROC-AUC": 0.7181,
+      "PR-AUC": 0.5817,
+      "Precision": 0.5043,
+      "Recall": 0.6268,
+      "F1": 0.5589,
+      "Inferenz (ms)": 4.1387,
+      "Größe (MB)": 0.0022
+    },
+    {
+      "Modell": "Dummy",
+      "ROC-AUC": 0.5,
+      "PR-AUC": 0.3374,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "Inferenz (ms)": 4.3952,
+      "Größe (MB)": 0.002
+    }
+  ],
+  "kpi": [
+    {
+      "KPI": "K1",
+      "Beschreibung": "ROC-AUC (Test)",
+      "Ziel": "≥ 0,70",
+      "Ergebnis": 0.786,
+      "erfüllt": true
+    },
+    {
+      "KPI": "K2",
+      "Beschreibung": "Recall beim Schwellenwert",
+      "Ziel": "≥ 0,60",
+      "Ergebnis": 0.6,
+      "erfüllt": true
+    },
+    {
+      "KPI": "K3",
+      "Beschreibung": "ΔROC-AUC mit − ohne Wetter (Random Forest)",
+      "Ziel": "≥ 0,02",
+      "Ergebnis": -0.007,
+      "erfüllt": false
+    },
+    {
+      "KPI": "K4",
+      "Beschreibung": "Inferenzzeit",
+      "Ziel": "< 500 ms",
+      "Ergebnis": 32.097,
+      "erfüllt": true
+    },
+    {
+      "KPI": "–",
+      "Beschreibung": "besser als Baseline (ROC-AUC)",
+      "Ziel": "> Dummy",
+      "Ergebnis": 0.786,
+      "erfüllt": true
+    }
+  ],
+  "sklearn": "1.9.1"
+}

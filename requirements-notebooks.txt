@@ -1,0 +1,11 @@
+pandas>=2.0
+numpy
+pyarrow
+duckdb>=1.1
+matplotlib
+requests
+huggingface_hub
+scikit-learn
+mlflow
+streamlit
+jupyter
