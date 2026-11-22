@@ -4,11 +4,31 @@
 
 Data-Science-Projekt nach dem **QUA³CK-Prozessmodell** mit DB-Zughalten und stündlichen DWD-Wetterdaten.
 
-🔗 **Live-App:** *(Link zur Streamlit Cloud hier eintragen)*
+🔗 **Live-App:** *https://bahn-wetter.streamlit.app*
 
 ## Ergebnisse
 
-*(Nach dem Durchlauf aus `notebooks/K-Phase.ipynb` übernehmen: Portfolio-Zusammenfassung und KPI-Tabelle.)*
+**Finales Modell:** Random Forest – ROC-AUC 0.786 auf dem Testzeitraum (2026-08-19 bis 2026-10-31)
+
+| KPI | Beschreibung | Ziel | Ergebnis | erfüllt |
+|---|---|---|---|---|
+| K1 | ROC-AUC (Test) | ≥ 0,70 | 0.786 | ✅ |
+| K2 | Recall beim Schwellenwert | ≥ 0,60 | 0.600 | ✅ |
+| K3 | ΔROC-AUC mit − ohne Wetter (Random Forest) | ≥ 0,02 | -0.007 | ❌ |
+| K4 | Inferenzzeit | < 500 ms | 32.097 | ✅ |
+| – | besser als Baseline (ROC-AUC) | > Dummy | 0.786 | ✅ |
+
+| Modell | ROC-AUC | PR-AUC | Inferenz (ms) |
+|---|---|---|---|
+| Random Forest ohne Wetter | 0.793 | 0.677 | 31.2 |
+| Random Forest | 0.786 | 0.661 | 32.1 |
+| Entscheidungsbaum | 0.767 | 0.638 | 3.1 |
+| kNN | 0.740 | 0.605 | 5.4 |
+| Lineare SVM | 0.718 | 0.581 | 4.6 |
+| Logistische Regression | 0.718 | 0.582 | 4.1 |
+| Dummy | 0.500 | 0.337 | 4.4 |
+
+**Kernaussage:** Das Wetter der aktuellen Stunde verbessert die Vorhersage kaum (K3 nicht erfüllt) – die Pünktlichkeit hängt vor allem von Ort und Tageszeit ab.
 
 ## Vorgehen
 
