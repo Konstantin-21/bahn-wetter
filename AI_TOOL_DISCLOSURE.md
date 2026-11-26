@@ -1,8 +1,7 @@
 # Erklärung zur Nutzung von KI-Werkzeugen
 
 Das Projekt **Bahn × Wetter** wurde mithilfe von KI erstellt. Verwendet wurde **Claude (Anthropic)**, und zwar in allen Phasen des QUA³CK-Prozessmodells.
-
-Alle Ergebnisse habe ich geprüft, mit den echten Daten ausgeführt und, wo nötig, angepasst. 
+ 
 
 ## Verwendete Datensätze
 
